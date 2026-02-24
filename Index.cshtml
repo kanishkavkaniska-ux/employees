@@ -1,0 +1,14 @@
+﻿@using employees.Models
+@model IEnumerable<Employee>
+
+<h2>Employee List</h2>
+
+@foreach (var item in Model)
+{
+    <p>
+        @item.Id -
+        @item.Name -
+        @item.Position -
+        @item.Salary
+    </p>
+}
